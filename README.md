@@ -59,7 +59,7 @@ Open: http://localhost:8501
 
 ## ☁️ Deploy to Streamlit Cloud (Free)
 
-1. Push to GitHub (the `.gitignore` already excludes `.env` and `venv/`)
+1. Push to GitHub (the `.gitignore` already excludes)
 2. Go to https://streamlit.io/cloud → Sign in with GitHub
 3. Click **New app** → select your repo → entry point: `app.py`
 4. Under **Secrets**, add:
@@ -97,6 +97,5 @@ multi-agent-task-manager/
 ├── database/
 │   └── db.py               # SQLite setup and helpers
 ├── requirements.txt
-├── .env.example
 └── .gitignore
 ```
